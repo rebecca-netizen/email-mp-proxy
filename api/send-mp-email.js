@@ -1,6 +1,7 @@
 // api/send-mp-email.js
 // Server-side MP email sender using SendGrid + webhook logging + CORS
 
+const withContactDetails = require('../lib/contact-details');
 const sgMail = require("@sendgrid/mail");
 
 const SENDGRID_API_KEY = process.env.SENDGRID_API_KEY || "";
@@ -12,6 +13,22 @@ if (SENDGRID_API_KEY) {
   sgMail.setApiKey(SENDGRID_API_KEY);
 } else {
   console.warn("SENDGRID_API_KEY is not set – send-mp-email will fail to send mail.");
+}
+
+// These two forms were copied from Back Our Troops. Classify by the
+// browser's site, not the editable subject. Never use this for authorisation.
+function reportingPage(page, headers) {
+  if (page !== 'backourtroops' && page !== 'backourtroops-test') return page;
+  let host;
+  try {
+    host = new URL(headers.origin || headers.referer).hostname.replace(/^www\./, '');
+  } catch {
+    return page;
+  }
+  const suffix = page.endsWith('-test') ? '-test' : '';
+  if (host === 'standup4brexit.com') return 'standup4brexit' + suffix;
+  if (host === 'no2eu.co.uk') return 'no2eu' + suffix;
+  return page;
 }
 
 function setCors(res) {
@@ -67,7 +84,8 @@ module.exports = async function (req, res) {
     }
 
     // Basic validation
-    if (!to || !subject || !body || !userEmail) {
+    if (!to || !subject || typeof body !== "string" || !body.trim() ||
+        typeof userEmail !== "string" || !userEmail.trim() || /[\r\n]/.test(userEmail)) {
       res.statusCode = 400;
       return res.end("Missing required fields");
     }
@@ -77,13 +95,19 @@ module.exports = async function (req, res) {
       return res.end("Email service not configured (API key missing)");
     }
 
+    // Central to every MP campaign, including older forms without a page ID.
+    const email = userEmail.trim();
+    const messageText = withContactDetails({
+      body, userName, userEmail: email, postcode, constituency, to,
+    });
+
     // Build and send email via SendGrid
     const msg = {
       to,
       from: { email: FROM_EMAIL, name: userName },
       subject,
-      text: body,
-      replyTo: { email: userEmail, name: userName },
+      text: messageText,
+      replyTo: { email, name: userName },
     };
 
     await sgMail.send(msg);
@@ -98,10 +122,10 @@ module.exports = async function (req, res) {
             type: "mp-email-sent",
             clientId: clientId || null,
             clientToken: clientToken || null,
-            page: page || null,
+            page: reportingPage(page, req.headers) || null,
 
             userName: userName || null,
-            userEmail: userEmail || null,
+            userEmail: email,
 
             mpName: mpName || null,
             mpEmail: to,
@@ -109,7 +133,7 @@ module.exports = async function (req, res) {
             postcode: postcode || null,
 
             subject,
-            body, // full final email text
+            body: messageText, // full final email text
 
             // Campaign-level consent ("yes"/"no" from front end, or null)
             consent: consent || null,
