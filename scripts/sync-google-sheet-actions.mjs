@@ -147,7 +147,8 @@ async function loadCampaignRules() {
   const { data, error } = await supabase
     .from('campaign_matching_rules')
     .select('*')
-    .eq('active', true);
+    .eq('active', true)
+    .order('priority', { ascending: true });
 
   if (error) throw error;
 
