@@ -13,9 +13,9 @@
   },
   {
     "constituency": "Aberdeen South",
-    "mp_name": "Stephen Flynn",
-    "party": "Scottish National Party",
-    "email": "stephen.flynn.mp@parliament.uk"
+    "mp_name": "Douglas Lumsden",
+    "party": "Conservative",
+    "email": "douglas.lumsden.mp@parliament.uk"
   },
   {
     "constituency": "Aberdeenshire North and Moray East",
@@ -44,18 +44,18 @@
   {
     "constituency": "Alloa and Grangemouth",
     "mp_name": "Brian Leishman",
-    "party": "Independent",
+    "party": "Labour",
     "email": "brian.leishman.mp@parliament.uk"
   },
   {
     "constituency": "Altrincham and Sale West",
-    "mp_name": "Connor Rand",
+    "mp_name": "Mr Connor Rand",
     "party": "Labour",
     "email": "connor.rand.mp@parliament.uk"
   },
   {
     "constituency": "Alyn and Deeside",
-    "mp_name": "Mark Tami",
+    "mp_name": "Sir Mark Tami",
     "party": "Labour",
     "email": "tamim@parliament.uk"
   },
@@ -73,9 +73,9 @@
   },
   {
     "constituency": "Arbroath and Broughty Ferry",
-    "mp_name": "Stephen Gethins",
+    "mp_name": "Lara Bird",
     "party": "Scottish National Party",
-    "email": "stephen.gethins.mp@parliament.uk"
+    "email": "lara.bird.mp@parliament.uk"
   },
   {
     "constituency": "Argyll, Bute and South Lochaber",
@@ -157,7 +157,7 @@
   },
   {
     "constituency": "Basildon and Billericay",
-    "mp_name": "Richard Holden",
+    "mp_name": "Mr Richard Holden",
     "party": "Conservative",
     "email": "richard.holden.mp@parliament.uk"
   },
@@ -182,12 +182,12 @@
   {
     "constituency": "Bathgate and Linlithgow",
     "mp_name": "Kirsteen Sullivan",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "kirsteen.sullivan.mp@parliament.uk"
   },
   {
     "constituency": "Battersea",
-    "mp_name": "Marsha de Cordova",
+    "mp_name": "Marsha De Cordova",
     "party": "Labour",
     "email": "marsha.decordova.mp@parliament.uk"
   },
@@ -259,7 +259,7 @@
   },
   {
     "constituency": "Bexhill and Battle",
-    "mp_name": "Kieran Mullan",
+    "mp_name": "Dr Kieran Mullan",
     "party": "Conservative",
     "email": "kieran.mullan.mp@parliament.uk"
   },
@@ -284,7 +284,7 @@
   {
     "constituency": "Birmingham Edgbaston",
     "mp_name": "Preet Kaur Gill",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "preet.gill.mp@parliament.uk"
   },
   {
@@ -337,13 +337,13 @@
   },
   {
     "constituency": "Bishop Auckland",
-    "mp_name": "Sam Rushworth",
+    "mp_name": "Dr Sam Rushworth",
     "party": "Labour",
     "email": "sam.rushworth.mp@parliament.uk"
   },
   {
     "constituency": "Blackburn",
-    "mp_name": "Adnan Hussain",
+    "mp_name": "Mr Adnan Hussain",
     "party": "Independent",
     "email": "adnan.hussain.mp@parliament.uk"
   },
@@ -463,7 +463,7 @@
   },
   {
     "constituency": "Braintree",
-    "mp_name": "James Cleverly",
+    "mp_name": "Sir James Cleverly",
     "party": "Conservative",
     "email": "james.cleverly.mp@parliament.uk"
   },
@@ -505,7 +505,7 @@
   },
   {
     "constituency": "Bridgwater",
-    "mp_name": "Ashley Fox",
+    "mp_name": "Sir Ashley Fox",
     "party": "Conservative",
     "email": "ashley.fox.mp@parliament.uk"
   },
@@ -602,7 +602,7 @@
   {
     "constituency": "Burnley",
     "mp_name": "Oliver Ryan",
-    "party": "Independent",
+    "party": "Labour (Co-op)",
     "email": "oliver.ryan.mp@parliament.uk"
   },
   {
@@ -613,7 +613,7 @@
   },
   {
     "constituency": "Bury North",
-    "mp_name": "James Frith",
+    "mp_name": "Mr James Frith",
     "party": "Labour",
     "email": "james.frith.mp@parliament.uk"
   },
@@ -625,7 +625,7 @@
   },
   {
     "constituency": "Bury St Edmunds and Stowmarket",
-    "mp_name": "Peter Prinsley",
+    "mp_name": "Dr Peter Prinsley",
     "party": "Labour",
     "email": "peter.prinsley.mp@parliament.uk"
   },
@@ -638,7 +638,7 @@
   {
     "constituency": "Caerphilly",
     "mp_name": "Chris Evans",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "chris.evans.mp@parliament.uk"
   },
   {
@@ -692,18 +692,18 @@
   {
     "constituency": "Cardiff South and Penarth",
     "mp_name": "Stephen Doughty",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "stephen.doughty.mp@parliament.uk"
   },
   {
     "constituency": "Cardiff West",
-    "mp_name": "Alex Barros-Curtis",
+    "mp_name": "Mr Alex Barros-Curtis",
     "party": "Labour",
     "email": "alex.barroscurtis.mp@parliament.uk"
   },
   {
     "constituency": "Carlisle",
-    "mp_name": "Julie Minns",
+    "mp_name": "Ms Julie Minns",
     "party": "Labour",
     "email": "julie.minns.mp@parliament.uk"
   },
@@ -727,14 +727,14 @@
   },
   {
     "constituency": "Central Devon",
-    "mp_name": "Mel Stride",
+    "mp_name": "Sir Mel Stride",
     "party": "Conservative",
     "email": "mel.stride.mp@parliament.uk"
   },
   {
     "constituency": "Central Suffolk and North Ipswich",
     "mp_name": "Patrick Spencer",
-    "party": "Independent",
+    "party": "Conservative",
     "email": "patrick.spencer.mp@parliament.uk"
   },
   {
@@ -793,7 +793,7 @@
   },
   {
     "constituency": "Chesterfield",
-    "mp_name": "Toby Perkins",
+    "mp_name": "Mr Toby Perkins",
     "party": "Labour",
     "email": "toby.perkins.mp@parliament.uk"
   },
@@ -805,7 +805,7 @@
   },
   {
     "constituency": "Chingford and Woodford Green",
-    "mp_name": "Iain Duncan Smith",
+    "mp_name": "Sir Iain Duncan Smith",
     "party": "Conservative",
     "email": "iain.duncansmith.mp@parliament.uk"
   },
@@ -823,20 +823,20 @@
   },
   {
     "constituency": "Chorley",
-    "mp_name": "Lindsay Hoyle",
+    "mp_name": "Sir Lindsay Hoyle",
     "party": "Speaker",
     "email": "lindsay.hoyle.mp@parliament.uk"
   },
   {
     "constituency": "Christchurch",
-    "mp_name": "Christopher Chope",
+    "mp_name": "Sir Christopher Chope",
     "party": "Conservative",
     "email": "chopec@parliament.uk"
   },
   {
     "constituency": "Cities of London and Westminster",
     "mp_name": "Rachel Blake",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "rachel.blake.mp@parliament.uk"
   },
   {
@@ -926,7 +926,7 @@
   {
     "constituency": "Cramlington and Killingworth",
     "mp_name": "Emma Foody",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "emma.foody.mp@parliament.uk"
   },
   {
@@ -998,7 +998,7 @@
   {
     "constituency": "Derby South",
     "mp_name": "Baggy Shanker",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "baggy.shanker.mp@parliament.uk"
   },
   {
@@ -1022,7 +1022,7 @@
   {
     "constituency": "Doncaster Central",
     "mp_name": "Sally Jameson",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "sally.jameson.mp@parliament.uk"
   },
   {
@@ -1105,14 +1105,14 @@
   },
   {
     "constituency": "Ealing Central and Acton",
-    "mp_name": "Rupa Huq",
+    "mp_name": "Dr Rupa Huq",
     "party": "Labour",
     "email": "rupa.huq.mp@parliament.uk"
   },
   {
     "constituency": "Ealing North",
     "mp_name": "James Murray",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "james.murray.mp@parliament.uk"
   },
   {
@@ -1147,7 +1147,7 @@
   },
   {
     "constituency": "East Ham",
-    "mp_name": "Stephen Timms",
+    "mp_name": "Sir Stephen Timms",
     "party": "Labour",
     "email": "timmss@parliament.uk"
   },
@@ -1165,9 +1165,9 @@
   },
   {
     "constituency": "East Londonderry",
-    "mp_name": "Gregory Campbell",
+    "mp_name": "Mr Gregory Campbell",
     "party": "Democratic Unionist Party",
-    "email": "aaron.callan@parliament.uk"
+    "email": "dupcoleraine@parliament.uk"
   },
   {
     "constituency": "East Renfrewshire",
@@ -1183,14 +1183,14 @@
   },
   {
     "constituency": "East Thanet",
-    "mp_name": "Polly Billington",
+    "mp_name": "Ms Polly Billington",
     "party": "Labour",
     "email": "polly.billington.mp@parliament.uk"
   },
   {
     "constituency": "East Wiltshire",
     "mp_name": "Danny Kruger",
-    "party": "Conservative",
+    "party": "Reform UK",
     "email": "danny.kruger.mp@parliament.uk"
   },
   {
@@ -1231,7 +1231,7 @@
   },
   {
     "constituency": "Edinburgh South West",
-    "mp_name": "Scott Arthur",
+    "mp_name": "Dr Scott Arthur",
     "party": "Labour",
     "email": "scott.arthur.mp@parliament.uk"
   },
@@ -1244,7 +1244,7 @@
   {
     "constituency": "Edmonton and Winchmore Hill",
     "mp_name": "Kate Osamor",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "kate.osamor.mp@parliament.uk"
   },
   {
@@ -1273,7 +1273,7 @@
   },
   {
     "constituency": "Epping Forest",
-    "mp_name": "Neil Hudson",
+    "mp_name": "Dr Neil Hudson",
     "party": "Conservative",
     "email": "neil.hudson.mp@parliament.uk"
   },
@@ -1291,7 +1291,7 @@
   },
   {
     "constituency": "Erith and Thamesmead",
-    "mp_name": "Abena Oppong-Asare",
+    "mp_name": "Ms Abena Oppong-Asare",
     "party": "Labour",
     "email": "abena.oppongasare.mp@parliament.uk"
   },
@@ -1322,7 +1322,7 @@
   {
     "constituency": "Fareham and Waterlooville",
     "mp_name": "Suella Braverman",
-    "party": "Conservative",
+    "party": "Reform UK",
     "email": "suella.braverman.mp@parliament.uk"
   },
   {
@@ -1340,7 +1340,7 @@
   {
     "constituency": "Feltham and Heston",
     "mp_name": "Seema Malhotra",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "seema.malhotra.mp@parliament.uk"
   },
   {
@@ -1387,13 +1387,13 @@
   },
   {
     "constituency": "Fylde",
-    "mp_name": "Andrew Snowden",
+    "mp_name": "Mr Andrew Snowden",
     "party": "Conservative",
     "email": "andrew.snowden.mp@parliament.uk"
   },
   {
     "constituency": "Gainsborough",
-    "mp_name": "Edward Leigh",
+    "mp_name": "Sir Edward Leigh",
     "party": "Conservative",
     "email": "edward.leigh.mp@parliament.uk"
   },
@@ -1441,7 +1441,7 @@
   },
   {
     "constituency": "Glasgow South West",
-    "mp_name": "Zubir Ahmed",
+    "mp_name": "Dr Zubir Ahmed",
     "party": "Labour",
     "email": "zubir.ahmed.mp@parliament.uk"
   },
@@ -1471,7 +1471,7 @@
   },
   {
     "constituency": "Godalming and Ash",
-    "mp_name": "Jeremy Hunt",
+    "mp_name": "Sir Jeremy Hunt",
     "party": "Conservative",
     "email": "huntj@parliament.uk"
   },
@@ -1489,13 +1489,13 @@
   },
   {
     "constituency": "Gorton and Denton",
-    "mp_name": "Andrew Gwynne",
-    "party": "Independent",
-    "email": "gwynnea@parliament.uk"
+    "mp_name": "Hannah Spencer",
+    "party": "Green Party",
+    "email": "hannah.spencer.mp@parliament.uk"
   },
   {
     "constituency": "Gosport",
-    "mp_name": "Caroline Dinenage",
+    "mp_name": "Dame Caroline Dinenage",
     "party": "Conservative",
     "email": "caroline.dinenage.mp@parliament.uk"
   },
@@ -1513,7 +1513,7 @@
   },
   {
     "constituency": "Gravesham",
-    "mp_name": "Lauren Sullivan",
+    "mp_name": "Dr Lauren Sullivan",
     "party": "Labour",
     "email": "lauren.sullivan.mp@parliament.uk"
   },
@@ -1526,7 +1526,7 @@
   {
     "constituency": "Great Yarmouth",
     "mp_name": "Rupert Lowe",
-    "party": "Independent",
+    "party": "Restore Britain",
     "email": "rupert.lowe.mp@parliament.uk"
   },
   {
@@ -1543,15 +1543,15 @@
   },
   {
     "constituency": "Hackney North and Stoke Newington",
-    "mp_name": "Diane Abbott",
-    "party": "Independent",
+    "mp_name": "Ms Diane Abbott",
+    "party": "Labour",
     "email": "diane.abbott.office@parliament.uk"
   },
   {
     "constituency": "Hackney South and Shoreditch",
-    "mp_name": "Meg Hillier",
-    "party": "Labour",
-    "email": "meghilliermp@parliament.uk"
+    "mp_name": "Dame Meg Hillier",
+    "party": "Labour (Co-op)",
+    "email": "meg.hillier.mp@parliament.uk"
   },
   {
     "constituency": "Halesowen",
@@ -1562,7 +1562,7 @@
   {
     "constituency": "Halifax",
     "mp_name": "Kate Dearden",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "kate.dearden.mp@parliament.uk"
   },
   {
@@ -1598,7 +1598,7 @@
   {
     "constituency": "Harlow",
     "mp_name": "Chris Vince",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "chris.vince.mp@parliament.uk"
   },
   {
@@ -1622,25 +1622,25 @@
   {
     "constituency": "Harrow West",
     "mp_name": "Gareth Thomas",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "gareth.thomas.mp@parliament.uk"
   },
   {
     "constituency": "Hartlepool",
-    "mp_name": "Jonathan Brash",
+    "mp_name": "Mr Jonathan Brash",
     "party": "Labour",
     "email": "jonathan.brash.mp@parliament.uk"
   },
   {
     "constituency": "Harwich and North Essex",
-    "mp_name": "Bernard Jenkin",
+    "mp_name": "Sir Bernard Jenkin",
     "party": "Conservative",
     "email": "bernard.jenkin.mp@parliament.uk"
   },
   {
     "constituency": "Hastings and Rye",
     "mp_name": "Helena Dollimore",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "helena.dollimore.mp@parliament.uk"
   },
   {
@@ -1652,7 +1652,7 @@
   {
     "constituency": "Hayes and Harlington",
     "mp_name": "John McDonnell",
-    "party": "Independent",
+    "party": "Labour",
     "email": "mcdonnellj@parliament.uk"
   },
   {
@@ -1687,7 +1687,7 @@
   },
   {
     "constituency": "Herne Bay and Sandwich",
-    "mp_name": "Roger Gale",
+    "mp_name": "Sir Roger Gale",
     "party": "Conservative",
     "email": "galerj@parliament.uk"
   },
@@ -1699,7 +1699,7 @@
   },
   {
     "constituency": "Hertsmere",
-    "mp_name": "Oliver Dowden",
+    "mp_name": "Sir Oliver Dowden",
     "party": "Conservative",
     "email": "oliver.dowden.mp@parliament.uk"
   },
@@ -1711,7 +1711,7 @@
   },
   {
     "constituency": "Heywood and Middleton North",
-    "mp_name": "Elsie Blundell",
+    "mp_name": "Mrs Elsie Blundell",
     "party": "Labour",
     "email": "elsie.blundell.mp@parliament.uk"
   },
@@ -1723,7 +1723,7 @@
   },
   {
     "constituency": "Hinckley and Bosworth",
-    "mp_name": "Luke Evans",
+    "mp_name": "Dr Luke Evans",
     "party": "Conservative",
     "email": "luke.evans.mp@parliament.uk"
   },
@@ -1813,14 +1813,14 @@
   },
   {
     "constituency": "Inverness, Skye and West Ross-shire",
-    "mp_name": "Angus MacDonald",
+    "mp_name": "Mr Angus MacDonald",
     "party": "Liberal Democrat",
     "email": "angus.macdonald.mp@parliament.uk"
   },
   {
     "constituency": "Ipswich",
     "mp_name": "Jack Abbott",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "jack.abbott.mp@parliament.uk"
   },
   {
@@ -1838,7 +1838,7 @@
   {
     "constituency": "Islington North",
     "mp_name": "Jeremy Corbyn",
-    "party": "Independent",
+    "party": "Your Party",
     "email": "jeremy.corbyn.mp@parliament.uk"
   },
   {
@@ -1861,7 +1861,7 @@
   },
   {
     "constituency": "Kenilworth and Southam",
-    "mp_name": "Jeremy Wright",
+    "mp_name": "Sir Jeremy Wright",
     "party": "Conservative",
     "email": "jeremy.wright.mp@parliament.uk"
   },
@@ -1897,7 +1897,7 @@
   },
   {
     "constituency": "Kingston upon Hull North and Cottingham",
-    "mp_name": "Diana Johnson",
+    "mp_name": "Dame Diana Johnson",
     "party": "Labour",
     "email": "johnsond@parliament.uk"
   },
@@ -1934,7 +1934,7 @@
   {
     "constituency": "Leeds Central and Headingley",
     "mp_name": "Alex Sobel",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "alex.sobel.mp@parliament.uk"
   },
   {
@@ -1994,7 +1994,7 @@
   {
     "constituency": "Leigh and Atherton",
     "mp_name": "Jo Platt",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "jo.platt.mp@parliament.uk"
   },
   {
@@ -2023,7 +2023,7 @@
   },
   {
     "constituency": "Leyton and Wanstead",
-    "mp_name": "Calvin Bailey",
+    "mp_name": "Mr Calvin Bailey",
     "party": "Labour",
     "email": "calvin.bailey.mp@parliament.uk"
   },
@@ -2035,7 +2035,7 @@
   },
   {
     "constituency": "Lincoln",
-    "mp_name": "Hamish Falconer",
+    "mp_name": "Mr Hamish Falconer",
     "party": "Labour",
     "email": "hamish.falconer.mp@parliament.uk"
   },
@@ -2077,19 +2077,19 @@
   },
   {
     "constituency": "Llanelli",
-    "mp_name": "Nia Griffith",
+    "mp_name": "Dame Nia Griffith",
     "party": "Labour",
     "email": "nia.griffith.mp@parliament.uk"
   },
   {
     "constituency": "Lothian East",
-    "mp_name": "Douglas Alexander",
-    "party": "Labour",
+    "mp_name": "Mr Douglas Alexander",
+    "party": "Labour (Co-op)",
     "email": "douglas.alexander.mp@parliament.uk"
   },
   {
     "constituency": "Loughborough",
-    "mp_name": "Jeevun Sandher",
+    "mp_name": "Dr Jeevun Sandher",
     "party": "Labour",
     "email": "jeevun.sandher.mp@parliament.uk"
   },
@@ -2125,7 +2125,7 @@
   },
   {
     "constituency": "Maidenhead",
-    "mp_name": "Joshua Reynolds",
+    "mp_name": "Mr Joshua Reynolds",
     "party": "Liberal Democrat",
     "email": "joshua.reynolds.mp@parliament.uk"
   },
@@ -2138,19 +2138,19 @@
   {
     "constituency": "Makerfield",
     "mp_name": "Andy Burnham",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "andy.burnham.mp@parliament.uk"
   },
   {
     "constituency": "Maldon",
-    "mp_name": "John Whittingdale",
+    "mp_name": "Sir John Whittingdale",
     "party": "Conservative",
     "email": "john.whittingdale.mp@parliament.uk"
   },
   {
     "constituency": "Manchester Central",
     "mp_name": "Lucy Powell",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "contact@lucypowell.org.uk"
   },
   {
@@ -2233,7 +2233,7 @@
   },
   {
     "constituency": "Mid Leicestershire",
-    "mp_name": "Peter Bedford",
+    "mp_name": "Mr Peter Bedford",
     "party": "Conservative",
     "email": "peter.bedford.mp@parliament.uk"
   },
@@ -2251,7 +2251,7 @@
   },
   {
     "constituency": "Mid Ulster",
-    "mp_name": "Cathal Mallaghan",
+    "mp_name": "Mr Cathal Mallaghan",
     "party": "Sinn Féin",
     "email": "cathal.mallaghan.mp@parliament.uk"
   },
@@ -2276,7 +2276,7 @@
   {
     "constituency": "Midlothian",
     "mp_name": "Kirsty McNeill",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "kirsty.mcneill.mp@parliament.uk"
   },
   {
@@ -2293,7 +2293,7 @@
   },
   {
     "constituency": "Mitcham and Morden",
-    "mp_name": "Siobhain McDonagh",
+    "mp_name": "Dame Siobhain McDonagh",
     "party": "Labour",
     "email": "mcdonaghs@parliament.uk"
   },
@@ -2341,31 +2341,31 @@
   },
   {
     "constituency": "New Forest East",
-    "mp_name": "Julian Lewis",
+    "mp_name": "Sir Julian Lewis",
     "party": "Conservative",
     "email": null
   },
   {
     "constituency": "New Forest West",
-    "mp_name": "Desmond Swayne",
+    "mp_name": "Sir Desmond Swayne",
     "party": "Conservative",
     "email": "swayned@parliament.uk"
   },
   {
     "constituency": "Newark",
     "mp_name": "Robert Jenrick",
-    "party": "Conservative",
+    "party": "Reform UK",
     "email": "robert.jenrick.mp@parliament.uk"
   },
   {
     "constituency": "Newbury",
-    "mp_name": "Lee Dillon",
+    "mp_name": "Mr Lee Dillon",
     "party": "Liberal Democrat",
     "email": "lee.dillon.mp@parliament.uk"
   },
   {
     "constituency": "Newcastle upon Tyne Central and West",
-    "mp_name": "Chi Onwurah",
+    "mp_name": "Dame Chi Onwurah",
     "party": "Labour",
     "email": "chi.onwurah.mp@parliament.uk"
   },
@@ -2449,7 +2449,7 @@
   },
   {
     "constituency": "North Cotswolds",
-    "mp_name": "Geoffrey Clifton-Brown",
+    "mp_name": "Sir Geoffrey Clifton-Brown",
     "party": "Conservative",
     "email": "cliftonbrowng@parliament.uk"
   },
@@ -2481,13 +2481,13 @@
     "constituency": "North East Cambridgeshire",
     "mp_name": "Steve Barclay",
     "party": "Conservative",
-    "email": "stephen.barclay.mp@parliament.uk"
+    "email": "steve@stevebarclay.net"
   },
   {
     "constituency": "North East Derbyshire",
-    "mp_name": "Louise Jones",
+    "mp_name": "Louise Sandher-Jones",
     "party": "Labour",
-    "email": "louise.jones.mp@parliament.uk"
+    "email": "louise.sandherjones.mp@parliament.uk"
   },
   {
     "constituency": "North East Fife",
@@ -2504,7 +2504,7 @@
   {
     "constituency": "North East Hertfordshire",
     "mp_name": "Chris Hinchliff",
-    "party": "Independent",
+    "party": "Labour",
     "email": "chris.hinchliff.mp@parliament.uk"
   },
   {
@@ -2515,7 +2515,7 @@
   },
   {
     "constituency": "North Herefordshire",
-    "mp_name": "Ellie Chowns",
+    "mp_name": "Dr Ellie Chowns",
     "party": "Green Party",
     "email": "ellie.chowns.mp@parliament.uk"
   },
@@ -2557,7 +2557,7 @@
   },
   {
     "constituency": "North West Essex",
-    "mp_name": "Kemi Badenoch",
+    "mp_name": "Mrs Kemi Badenoch",
     "party": "Conservative",
     "email": "kemi.badenoch.mp@parliament.uk"
   },
@@ -2594,7 +2594,7 @@
   {
     "constituency": "Norwich North",
     "mp_name": "Alice Macdonald",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "alice.macdonald.mp@parliament.uk"
   },
   {
@@ -2612,7 +2612,7 @@
   {
     "constituency": "Nottingham North and Kimberley",
     "mp_name": "Alex Norris",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "alex.norris.mp@parliament.uk"
   },
   {
@@ -2629,7 +2629,7 @@
   },
   {
     "constituency": "Old Bexley and Sidcup",
-    "mp_name": "Louie French",
+    "mp_name": "Mr Louie French",
     "party": "Conservative",
     "email": "louie.french.mp@parliament.uk"
   },
@@ -2642,12 +2642,12 @@
   {
     "constituency": "Oldham West, Chadderton and Royton",
     "mp_name": "Jim McMahon",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "jim.mcmahon.mp@parliament.uk"
   },
   {
     "constituency": "Orkney and Shetland",
-    "mp_name": "Alistair Carmichael",
+    "mp_name": "Mr Alistair Carmichael",
     "party": "Liberal Democrat",
     "email": "carmichaela@parliament.uk"
   },
@@ -2666,7 +2666,7 @@
   {
     "constituency": "Oxford East",
     "mp_name": "Anneliese Dodds",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "anneliese.dodds.mp@parliament.uk"
   },
   {
@@ -2690,7 +2690,7 @@
   {
     "constituency": "Peckham",
     "mp_name": "Miatta Fahnbulleh",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "miatta.fahnbulleh.mp@parliament.uk"
   },
   {
@@ -2701,7 +2701,7 @@
   },
   {
     "constituency": "Penistone and Stocksbridge",
-    "mp_name": "Marie Tidball",
+    "mp_name": "Dr Marie Tidball",
     "party": "Labour",
     "email": "marie.tidball.mp@parliament.uk"
   },
@@ -2720,7 +2720,7 @@
   {
     "constituency": "Peterborough",
     "mp_name": "Andrew Pakes",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "andrew.pakes.mp@parliament.uk"
   },
   {
@@ -2732,7 +2732,7 @@
   {
     "constituency": "Plymouth Sutton and Devonport",
     "mp_name": "Luke Pollard",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "luke.pollard.mp@parliament.uk"
   },
   {
@@ -2750,13 +2750,13 @@
   {
     "constituency": "Poole",
     "mp_name": "Neil Duncan-Jordan",
-    "party": "Independent",
+    "party": "Labour",
     "email": "neil.duncanjordan.mp@parliament.uk"
   },
   {
     "constituency": "Poplar and Limehouse",
     "mp_name": "Apsana Begum",
-    "party": "Independent",
+    "party": "Labour",
     "email": "apsana.begum.mp@parliament.uk"
   },
   {
@@ -2773,8 +2773,8 @@
   },
   {
     "constituency": "Preston",
-    "mp_name": "Mark Hendrick",
-    "party": "Labour",
+    "mp_name": "Sir Mark Hendrick",
+    "party": "Labour (Co-op)",
     "email": "mark.hendrick.mp@parliament.uk"
   },
   {
@@ -2797,7 +2797,7 @@
   },
   {
     "constituency": "Rayleigh and Wickford",
-    "mp_name": "Mark Francois",
+    "mp_name": "Mr Mark Francois",
     "party": "Conservative",
     "email": "mark.francois.mp@parliament.uk"
   },
@@ -2816,7 +2816,7 @@
   {
     "constituency": "Redcar",
     "mp_name": "Anna Turley",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "anna.turley.mp@parliament.uk"
   },
   {
@@ -2858,7 +2858,7 @@
   {
     "constituency": "Rochdale",
     "mp_name": "Paul Waugh",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "paul.waugh.mp@parliament.uk"
   },
   {
@@ -2870,7 +2870,7 @@
   {
     "constituency": "Romford",
     "mp_name": "Andrew Rosindell",
-    "party": "Conservative",
+    "party": "Reform UK",
     "email": "andrew.rosindell.mp@parliament.uk"
   },
   {
@@ -2917,7 +2917,7 @@
   },
   {
     "constituency": "Runnymede and Weybridge",
-    "mp_name": "Ben Spencer",
+    "mp_name": "Dr Ben Spencer",
     "party": "Conservative",
     "email": "ben.spencer.mp@parliament.uk"
   },
@@ -2959,7 +2959,7 @@
   },
   {
     "constituency": "Scunthorpe",
-    "mp_name": "Nicholas Dakin",
+    "mp_name": "Sir Nicholas Dakin",
     "party": "Labour",
     "email": "nic.dakin.mp@parliament.uk"
   },
@@ -3007,7 +3007,7 @@
   },
   {
     "constituency": "Sheffield South East",
-    "mp_name": "Clive Betts",
+    "mp_name": "Mr Clive Betts",
     "party": "Labour",
     "email": "officeofclivebettsmp@parliament.uk"
   },
@@ -3037,19 +3037,19 @@
   },
   {
     "constituency": "Skipton and Ripon",
-    "mp_name": "Julian Smith",
+    "mp_name": "Sir Julian Smith",
     "party": "Conservative",
     "email": "julian.smith.mp@parliament.uk"
   },
   {
     "constituency": "Sleaford and North Hykeham",
-    "mp_name": "Caroline Johnson",
+    "mp_name": "Dr Caroline Johnson",
     "party": "Conservative",
     "email": "caroline.johnson.mp@parliament.uk"
   },
   {
     "constituency": "Slough",
-    "mp_name": "Tanmanjeet Singh Dhesi",
+    "mp_name": "Mr Tanmanjeet Singh Dhesi",
     "party": "Labour",
     "email": "tan.dhesi.mp@parliament.uk"
   },
@@ -3061,7 +3061,7 @@
   },
   {
     "constituency": "Solihull West and Shirley",
-    "mp_name": "Neil Shastri-Hurst",
+    "mp_name": "Dr Neil Shastri-Hurst",
     "party": "Conservative",
     "email": "neil.shastrihurst.mp@parliament.uk"
   },
@@ -3085,7 +3085,7 @@
   },
   {
     "constituency": "South Cotswolds",
-    "mp_name": "Roz Savage",
+    "mp_name": "Dr Roz Savage",
     "party": "Liberal Democrat",
     "email": "roz.savage.mp@parliament.uk"
   },
@@ -3121,7 +3121,7 @@
   },
   {
     "constituency": "South Holland and The Deepings",
-    "mp_name": "John Hayes",
+    "mp_name": "Sir John Hayes",
     "party": "Conservative",
     "email": "hayesj@parliament.uk"
   },
@@ -3145,7 +3145,7 @@
   },
   {
     "constituency": "South Ribble",
-    "mp_name": "Paul Foster",
+    "mp_name": "Mr Paul Foster",
     "party": "Labour",
     "email": "paul.foster.mp@parliament.uk"
   },
@@ -3175,7 +3175,7 @@
   },
   {
     "constituency": "South West Hertfordshire",
-    "mp_name": "Gagan Mohindra",
+    "mp_name": "Mr Gagan Mohindra",
     "party": "Conservative",
     "email": "gagan.mohindra.mp@parliament.uk"
   },
@@ -3187,7 +3187,7 @@
   },
   {
     "constituency": "South West Wiltshire",
-    "mp_name": "Andrew Murrison",
+    "mp_name": "Dr Andrew Murrison",
     "party": "Conservative",
     "email": "murrisona@parliament.uk"
   },
@@ -3205,9 +3205,9 @@
   },
   {
     "constituency": "Southend East and Rochford",
-    "mp_name": "Bayo Alaba",
-    "party": "Labour",
-    "email": "bayo.alaba.mp@parliament.uk"
+    "mp_name": "Mr Bayo Alaba",
+    "party": "Independent",
+    "email": "bayo@bayoalaba.com"
   },
   {
     "constituency": "Southend West and Leigh",
@@ -3259,7 +3259,7 @@
   },
   {
     "constituency": "St Helens South and Whiston",
-    "mp_name": "Marie Rimmer",
+    "mp_name": "Ms Marie Rimmer",
     "party": "Labour",
     "email": "marie.rimmer.mp@parliament.uk"
   },
@@ -3283,14 +3283,14 @@
   },
   {
     "constituency": "Staffordshire Moorlands",
-    "mp_name": "Karen Bradley",
+    "mp_name": "Dame Karen Bradley",
     "party": "Conservative",
     "email": "karen.bradley.mp@parliament.uk"
   },
   {
     "constituency": "Stalybridge and Hyde",
     "mp_name": "Jonathan Reynolds",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "jonathan.reynolds.mp@parliament.uk"
   },
   {
@@ -3326,7 +3326,7 @@
   {
     "constituency": "Stoke-on-Trent Central",
     "mp_name": "Gareth Snell",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "gareth.snell.mp@parliament.uk"
   },
   {
@@ -3337,13 +3337,13 @@
   },
   {
     "constituency": "Stoke-on-Trent South",
-    "mp_name": "Allison Gardner",
+    "mp_name": "Dr Allison Gardner",
     "party": "Labour",
     "email": "allison.gardner.mp@parliament.uk"
   },
   {
     "constituency": "Stone, Great Wyrley and Penkridge",
-    "mp_name": "Gavin Williamson",
+    "mp_name": "Sir Gavin Williamson",
     "party": "Conservative",
     "email": "gavin.williamson.mp@parliament.uk"
   },
@@ -3374,7 +3374,7 @@
   {
     "constituency": "Streatham and Croydon North",
     "mp_name": "Steve Reed",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "steve.reed.mp@parliament.uk"
   },
   {
@@ -3385,7 +3385,7 @@
   },
   {
     "constituency": "Stroud",
-    "mp_name": "Simon Opher",
+    "mp_name": "Dr Simon Opher",
     "party": "Labour",
     "email": "simon.opher.mp@parliament.uk"
   },
@@ -3403,19 +3403,19 @@
   },
   {
     "constituency": "Surrey Heath",
-    "mp_name": "Al Pinkerton",
+    "mp_name": "Dr Al Pinkerton",
     "party": "Liberal Democrat",
     "email": "al.pinkerton.mp@parliament.uk"
   },
   {
     "constituency": "Sussex Weald",
-    "mp_name": "Nusrat Ghani",
+    "mp_name": "Ms Nusrat Ghani",
     "party": "Conservative",
     "email": "nusrat.ghani.mp@parliament.uk"
   },
   {
     "constituency": "Sutton Coldfield",
-    "mp_name": "Andrew Mitchell",
+    "mp_name": "Sir Andrew Mitchell",
     "party": "Conservative",
     "email": "andrew.mitchell.mp@parliament.uk"
   },
@@ -3517,7 +3517,7 @@
   },
   {
     "constituency": "Tooting",
-    "mp_name": "Rosena Allin-Khan",
+    "mp_name": "Dr Rosena Allin-Khan",
     "party": "Labour",
     "email": "rosena.allinkhan.mp@parliament.uk"
   },
@@ -3535,20 +3535,20 @@
   },
   {
     "constituency": "Torridge and Tavistock",
-    "mp_name": "Geoffrey Cox",
+    "mp_name": "Sir Geoffrey Cox",
     "party": "Conservative",
     "email": "coxg@parliament.uk"
   },
   {
     "constituency": "Tottenham",
-    "mp_name": "David Lammy",
+    "mp_name": "Mr David Lammy",
     "party": "Labour",
     "email": "david.lammy.mp@parliament.uk"
   },
   {
     "constituency": "Truro and Falmouth",
     "mp_name": "Jayne Kirkham",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "jayne.kirkham.mp@parliament.uk"
   },
   {
@@ -3565,14 +3565,14 @@
   },
   {
     "constituency": "Tynemouth",
-    "mp_name": "Alan Campbell",
+    "mp_name": "Sir Alan Campbell",
     "party": "Labour",
     "email": "alan.campbell.mp@parliament.uk"
   },
   {
     "constituency": "Upper Bann",
     "mp_name": "Carla Lockhart",
-    "party": "Democratic Unionist Party",
+    "party": "Independent",
     "email": "carla.lockhart.mp@parliament.uk"
   },
   {
@@ -3590,20 +3590,20 @@
   {
     "constituency": "Vauxhall and Camberwell Green",
     "mp_name": "Florence Eshalomi",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "florence.eshalomi.mp@parliament.uk"
   },
   {
     "constituency": "Wakefield and Rothwell",
     "mp_name": "Simon Lightwood",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "simon.lightwood.mp@parliament.uk"
   },
   {
     "constituency": "Wallasey",
-    "mp_name": "Angela Eagle",
+    "mp_name": "Dame Angela Eagle",
     "party": "Labour",
-    "email": "eaglea@parliament.uk"
+    "email": "angela.eagle.mp@parliament.uk"
   },
   {
     "constituency": "Walsall and Bloxwich",
@@ -3613,8 +3613,8 @@
   },
   {
     "constituency": "Walthamstow",
-    "mp_name": "Stella Creasy",
-    "party": "Labour",
+    "mp_name": "Ms Stella Creasy",
+    "party": "Labour (Co-op)",
     "email": "stella.creasy.mp@parliament.uk"
   },
   {
@@ -3626,7 +3626,7 @@
   {
     "constituency": "Warrington South",
     "mp_name": "Sarah Hall",
-    "party": "Labour",
+    "party": "Labour (Co-op)",
     "email": "sarah.hall.mp@parliament.uk"
   },
   {
@@ -3637,7 +3637,7 @@
   },
   {
     "constituency": "Washington and Gateshead South",
-    "mp_name": "Sharon Hodgson",
+    "mp_name": "Mrs Sharon Hodgson",
     "party": "Labour",
     "email": "sharon.hodgson.mp@parliament.uk"
   },
@@ -3727,7 +3727,7 @@
   },
   {
     "constituency": "West Worcestershire",
-    "mp_name": "Harriett Baldwin",
+    "mp_name": "Dame Harriett Baldwin",
     "party": "Conservative",
     "email": "harriett.baldwin.mp@parliament.uk"
   },
@@ -3745,7 +3745,7 @@
   },
   {
     "constituency": "Wetherby and Easingwold",
-    "mp_name": "Alec Shelbrooke",
+    "mp_name": "Sir Alec Shelbrooke",
     "party": "Conservative",
     "email": "alec.shelbrooke.mp@parliament.uk"
   },
@@ -3769,13 +3769,13 @@
   },
   {
     "constituency": "Wimbledon",
-    "mp_name": "Paul Kohler",
+    "mp_name": "Mr Paul Kohler",
     "party": "Liberal Democrat",
     "email": "paul.kohler.mp@parliament.uk"
   },
   {
     "constituency": "Winchester",
-    "mp_name": "Danny Chambers",
+    "mp_name": "Dr Danny Chambers",
     "party": "Liberal Democrat",
     "email": "danny.chambers.mp@parliament.uk"
   },
@@ -3805,7 +3805,7 @@
   },
   {
     "constituency": "Woking",
-    "mp_name": "Will Forster",
+    "mp_name": "Mr Will Forster",
     "party": "Liberal Democrat",
     "email": "will.forster.mp@parliament.uk"
   },
@@ -3847,7 +3847,7 @@
   },
   {
     "constituency": "Worthing West",
-    "mp_name": "Beccy Cooper",
+    "mp_name": "Dr Beccy Cooper",
     "party": "Labour",
     "email": "beccy.cooper.mp@parliament.uk"
   },
@@ -3890,12 +3890,12 @@
   {
     "constituency": "York Central",
     "mp_name": "Rachael Maskell",
-    "party": "Independent",
+    "party": "Labour (Co-op)",
     "email": "rachael.maskell.mp@parliament.uk"
   },
   {
     "constituency": "York Outer",
-    "mp_name": "Luke Charters",
+    "mp_name": "Mr Luke Charters",
     "party": "Labour",
     "email": "luke.charters.mp@parliament.uk"
   }
