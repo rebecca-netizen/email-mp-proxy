@@ -1,0 +1,32 @@
+name: Refresh Commons intelligence
+on:
+  schedule:
+    - cron: '47 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/commons-intelligence.yml']
+permissions:
+  contents: read
+concurrency:
+  group: commons-intelligence
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check the shared directory and postcode lookup
+        run: node --test test/*.test.cjs
+      - name: Refresh profiles, roles, Commons speeches, questions and selected votes
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: node scripts/parliament.cjs --apply
