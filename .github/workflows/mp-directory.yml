@@ -1,0 +1,118 @@
+name: Refresh MP directory from Parliament
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/mp-directory.yml']
+permissions:
+  contents: write
+concurrency:
+  group: mp-directory
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify 650 seats and their office contacts
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs')
+          const assert = require('node:assert/strict')
+          const file = 'api/data/emails.json'
+          const original = JSON.parse(fs.readFileSync(file))
+          const wait = ms => new Promise(resolve => setTimeout(resolve, ms))
+          async function get(path) {
+            const url = 'https://members-api.parliament.uk/api/' + path
+            for (let attempt = 0; attempt < 5; attempt++) {
+              try {
+                const response = await fetch(url, {redirect:'error', signal:AbortSignal.timeout(20000)})
+                if (!response.ok) throw Error(path + ' returned ' + response.status)
+                return await response.json()
+              } catch (error) {
+                if (attempt === 4) throw error
+                await wait(2000 * 2 ** attempt)
+              }
+            }
+          }
+          async function members() {
+            const seats = new Map(), ids = new Set(), memberIds = new Set()
+            for (let skip = 0; skip < 650; skip += 20) {
+              const page = await get('Location/Constituency/Search?skip=' + skip + '&take=20')
+              assert.equal(page.totalResults, 650)
+              for (const {value:s} of page.items) {
+                assert(s.id && !ids.has(s.id) && !s.endDate && !seats.has(s.name), 'Invalid seat ' + s.name)
+                ids.add(s.id)
+                assert(Object.hasOwn(s,'currentRepresentation'), 'Missing representation field')
+                const m = s.currentRepresentation?.member?.value
+                if (s.currentRepresentation !== null) {
+                  const h = m?.latestHouseMembership
+                  assert(m?.id && !memberIds.has(m.id) && m.nameDisplayAs && m.latestParty?.name &&
+                    h?.house === 1 && !h.membershipEndDate && h.membershipStatus?.statusIsActive &&
+                    h.membershipFromId === s.id, 'Check member for ' + s.name)
+                  memberIds.add(m.id)
+                }
+                seats.set(s.name, m || null)
+              }
+            }
+            assert.equal(seats.size, 650)
+            assert.equal(new Set(original.map(r => r.constituency)).size, 650)
+            assert.equal(original.length, 650)
+            return seats
+          }
+          async function sync() {
+            const seats = await members()
+            const queue = [...original], results = new Map()
+            async function worker() {
+              while (queue.length) {
+                const old = queue.shift(), seat = old.constituency
+                assert(seats.has(seat), 'Unmatched constituency: ' + seat)
+                const mp = seats.get(seat)
+                let email = null
+                if (mp) {
+                  const {value} = await get('Members/' + mp.id + '/Contact')
+                  assert(Array.isArray(value) && value.length, 'Incomplete contacts for ' + seat)
+                  const offices = value.filter(x => [1,4].includes(x.typeId) && x.email?.trim())
+                  for (const x of offices) assert(/^[^\s@,;<>]+@[^\s@,;<>]+\.[a-z]{2,}$/i.test(x.email.trim()), seat)
+                  const listed = offices.map(x => x.email.trim().toLowerCase())
+                  const preferred = offices.find(x => x.isPreferred) || offices.find(x => x.typeId === 1) || offices[0]
+                  email = listed.includes(old.email?.toLowerCase()) ? old.email : preferred?.email.trim() || null
+                  await wait(180)
+                }
+                results.set(seat, {...old, mp_name:mp?.nameDisplayAs || null, party:mp?.latestParty.name || null, email})
+              }
+            }
+            await Promise.all(Array.from({length:4},worker))
+            const next = original.map(r => results.get(r.constituency))
+            const emails = next.filter(r => r.email).map(r => r.email.toLowerCase())
+            assert.equal(new Set(emails).size,emails.length,'Duplicate email')
+            assert(emails.length >= 640,'Too many seats without email')
+            const changed = next.filter((r,i) => JSON.stringify(r) !== JSON.stringify(original[i]))
+            console.log('Checked 650 seats. Changed:',changed.length,'Missing email:',650-emails.length)
+            for (const row of changed) console.log(row.constituency, row.mp_name, row.party, row.email)
+            for (const row of next.filter(r => !r.email)) console.log('Unavailable:',row.constituency)
+            // Allow only the exact reviewed 21 Dec 2026 baseline for the one-off migration.
+            const digest = text => require('node:crypto').createHash('sha256').update(text).digest('hex')
+            const baseline = digest(fs.readFileSync(file)) === 'b316b58fcb11bd3d2ba878265bdb3b36b44b7ac33a9d609484d760031f1b5129' &&
+              digest(JSON.stringify(next,null,2)+'\n') === 'bc27e92582febdb4b1d7f5d597697f661cd3eb9052943c28dc842e9acbdab905'
+            assert(baseline || changed.length <= 15, 'Large change needs manual review')
+            if (changed.length) fs.writeFileSync(file,JSON.stringify(next,null,2)+'\n')
+          }
+          sync().catch(error => { console.error(error); process.exitCode=1 })
+          NODE
+      - name: Test directory and publish only changed records
+        run: |
+          node --test test/*.test.cjs
+          if git diff --quiet -- api/data/emails.json; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- api/data/emails.json
+          git commit -m 'Refresh current MP contact directory from UK Parliament'
+          git push origin HEAD:main
