@@ -1,4 +1,12 @@
-// api/mp.js — CommonJS + robust fallbacks + curated email override + CLIENT AUTH via ENV
+// Contains Parliamentary information licensed under the Open Parliament Licence v3.0.
+// https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/
+const directory = new Map(require('./data/emails.json').map(row=>[row.constituency,row]));
+const parliament = 'https://members-api.parliament.uk/api/';
+const finder = 'https://members.parliament.uk/FindYourMP';
+const unavailable = (res, reason, choices=[]) => send(res, 200, {
+  name: reason, party: null, email: null, constituency: choices.map(c=>c.name).join(' / '),
+  contact_url: finder, person_id: null, choices: choices.map(({id,name})=>({id,name}))
+});
 
 const { lookup: emergencyLookup } = require('../lib/postcode-fallback');
 
@@ -7,7 +15,7 @@ async function readJSON(url, timeoutMs = 3000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    const r = await fetch(url, { cache: 'no-store', signal: controller.signal });
+    const r = await fetch(url, { cache: 'no-store', redirect: "error", signal: controller.signal });
     return { ok: r.ok, status: r.status, body: r.ok ? await r.json() : null };
   } finally {
     clearTimeout(timer);
@@ -55,38 +63,6 @@ function buildClientsFromEnv() {
 
 const CLIENTS = buildClientsFromEnv();
 
-// ----- Your curated email list (RAW GitHub URL) -----
-const EMAIL_SOURCE_URL =
-  "https://raw.githubusercontent.com/rebecca-netizen/email-mp-proxy/main/api/data/emails.json";
-// Make sure the URL above loads JSON in your browser (no 404)
-
-// ----- Lightweight in-memory cache for the email list -----
-let EMAILS_CACHE = null;
-let EMAILS_CACHE_AT = 0;
-
-async function loadEmails() {
-  const now = Date.now();
-  // refresh every 10 minutes
-  if (EMAILS_CACHE && now - EMAILS_CACHE_AT < 10 * 60 * 1000) return EMAILS_CACHE;
-
-  const r = await readJSON(EMAIL_SOURCE_URL, 2000);
-  if (!r.ok) throw new Error(`Failed to load emails.json (${r.status})`);
-  const list = r.body;
-
-  // Build lookups (case-insensitive)
-  const byCon = Object.create(null);
-  const byName = Object.create(null);
-  for (const row of list) {
-    if (!row) continue;
-    if (row.constituency) byCon[row.constituency.toLowerCase()] = row.email ?? null;
-    if (row.mp_name) byName[row.mp_name.toLowerCase()] = row.email ?? null;
-  }
-
-  EMAILS_CACHE = { byCon, byName };
-  EMAILS_CACHE_AT = now;
-  return EMAILS_CACHE;
-}
-
 // ----- Helpers -----
 function setCORS(res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
@@ -99,28 +75,10 @@ function setCORS(res) {
 
 function send(res, status, body) {
   setCORS(res);
+  res.setHeader('Cache-Control','private, no-store');
   res.statusCode = status;
   res.setHeader("Content-Type", "application/json; charset=utf-8");
   res.end(JSON.stringify(body));
-}
-
-// Normalize a TWFY person/MP object or single-item array to a consistent shape
-function normalizePerson(raw) {
-  const p = Array.isArray(raw) ? raw[0] || {} : raw || {};
-  const name =
-    p.name ||
-    p.full_name ||
-    [p.given_name, p.family_name].filter(Boolean).join(" ") ||
-    [p.first_name, p.last_name].filter(Boolean).join(" ") ||
-    null;
-
-  return {
-    name: name || null,
-    party: p.party || null,
-    email: p.email || null,
-    constituency: p.constituency || null,
-    person_id: p.person_id || p.id || null,
-  };
 }
 
 // ----- Serverless function (CommonJS export) -----
@@ -150,92 +108,45 @@ module.exports = async function (req, res) {
     const { postcode } = req.query || {};
     if (!postcode) return send(res, 400, { error: "postcode is required" });
 
-    const KEY = process.env.TWFY_API_KEY;
-    if (!KEY) return send(res, 500, { error: "API key not configured" });
 
-    // 1) Primary lookup — getMP by postcode
-    const mpUrl = `https://www.theyworkforyou.com/api/getMP?postcode=${encodeURIComponent(
-      postcode
-    )}&output=js&key=${encodeURIComponent(KEY)}`;
-    let r;
-    try {
-      r = await readJSON(mpUrl);
-    } catch (_) {
-      return emergencyResponse(postcode, res);
+    if (typeof postcode !== 'string' || postcode.length > 32) return send(res,400,{error:'Invalid postcode'});
+    const pc = postcode.toUpperCase().replace(/\s/g,'');
+    if (!/^(?:[A-Z]{1,2}\d[A-Z0-9]?\d[A-Z]{2}|GIR0AA)$/.test(pc)) return send(res,400,{error:'Invalid postcode'});
+    const choice = req.query.constituency_id;
+    const result = await readJSON(parliament+'Location/Constituency/Search?searchText='+pc)
+      .catch(()=>null);
+    if (!result?.ok || !Array.isArray(result.body?.items) || !result.body.items.length) {
+      if (choice) return unavailable(res,'Please confirm your constituency with Parliament');
+      return emergencyResponse(pc,res);
     }
-    if (!r.ok) {
-      if (r.status >= 500 || r.status === 429) return emergencyResponse(postcode, res);
-      return send(res, r.status, { error: `TWFY ${r.status}` });
-    }
-    let { name, party, email, constituency, person_id } = normalizePerson(r.body);
-
-    // 2) Fallback A — getPerson if MP data was incomplete
-    if ((name == null || email == null) && person_id) {
-      const personUrl = `https://www.theyworkforyou.com/api/getPerson?id=${encodeURIComponent(
-        person_id
-      )}&output=js&key=${encodeURIComponent(KEY)}`;
-      const pr = await readJSON(personUrl).catch(() => ({ ok: false }));
-      if (pr.ok) {
-        const personRaw = pr.body;
-        const p = normalizePerson(personRaw);
-        if (name == null && p.name) name = p.name;
-        if (email == null && p.email) email = p.email;
-        if (!party && p.party) party = p.party;
-        if (!constituency && p.constituency) constituency = p.constituency;
+    const seats = result.body.items.map(item=>item.value);
+    if (result.body.totalResults!==seats.length || seats.some(s=>!Number.isInteger(s?.id)||!s.name||s.endDate))
+      return unavailable(res,'Please check your constituency with Parliament');
+    const seat = choice ? seats.find(s=>String(s.id)===choice) : seats.length===1 ? seats[0] : null;
+    if (!seat) return unavailable(res,'Check your constituency before contacting an MP',seats);
+    const member = seat.currentRepresentation?.member?.value;
+    const h = member?.latestHouseMembership;
+    if (!Number.isInteger(member?.id) || !member.nameDisplayAs || h?.membershipFromId!==seat.id ||
+        h.house!==1 || h.membershipEndDate || !h.membershipStatus?.statusIsActive)
+      return unavailable(res,'No current MP confirmed',[seat]);
+    const row = directory.get(seat.name);
+    // Never attach a predecessor's address to a newly elected member.
+    let email = row?.mp_name===member.nameDisplayAs ? row.email : null;
+    if (!email) {
+      const contacts = await readJSON(parliament+'Members/'+member.id+'/Contact',2000).catch(()=>null);
+      if (contacts?.ok && Array.isArray(contacts.body?.value)) {
+        const list = contacts.body.value.filter(x=>[1,4].includes(x.typeId)&&x.email?.trim());
+        const office = list.find(x=>x.isPreferred)||list.find(x=>x.typeId===1)||list[0];
+        email = office?.email.trim();
       }
     }
-
-    // 3) Fallback B — getMPs by constituency if still missing
-    if (name == null && constituency) {
-      const mpsUrl = `https://www.theyworkforyou.com/api/getMPs?output=js&key=${encodeURIComponent(
-        KEY
-      )}&constituency=${encodeURIComponent(constituency)}`;
-      const mr = await readJSON(mpsUrl).catch(() => ({ ok: false }));
-      if (mr.ok) {
-        const listRaw = mr.body; // often an array
-        const p = normalizePerson(listRaw);
-        if (!name && p.name) name = p.name;
-        if (!party && p.party) party = p.party;
-        if (!email && p.email) email = p.email;
-        if (!person_id && p.person_id) person_id = p.person_id;
-      }
-    }
-
-    if (!name || !constituency) return emergencyResponse(postcode, res);
-
-    // 4) Override email from curated list
-    try {
-      const emails = await loadEmails();
-      if (constituency) {
-        const byCon = emails.byCon[constituency.toLowerCase()];
-        if (byCon && String(byCon).trim()) email = byCon;
-        if (byCon === null) email = null;
-      }
-      if (!email && name) {
-        const byName = emails.byName[name.toLowerCase()];
-        if (byName && String(byName).trim()) email = byName;
-        if (byName === null) email = null;
-      }
-    } catch (e) {
-      console.warn("MP lookup: curated email refresh failed");
-    }
-
-    // 5) Contact page URL
-    const contact_url = person_id
-      ? `https://www.theyworkforyou.com/mp/?p=${encodeURIComponent(person_id)}`
-      : null;
-
-    // 6) Respond
-    return send(res, 200, {
-      name: name || null,
-      party: party || null,
-      email: email || null,
-      constituency: constituency || null,
-      person_id: person_id || null,
-      contact_url,
+    return send(res,200,{
+      name:member.nameDisplayAs, party:member.latestParty?.name || null,
+      email:email && /^[\w.+-]+@[\w.-]+\.[a-z]{2,}$/i.test(email) ? email : null,
+      constituency:seat.name, person_id:null, parliament_member_id:member.id,
+      contact_url:'https://members.parliament.uk/member/'+member.id+'/contact'
     });
-  } catch (e) {
-    console.error("MP lookup: handler error");
-    return send(res, 500, { error: "server error" });
+  } catch {
+    return send(res,503,{error:'MP lookup unavailable'});
   }
 };
